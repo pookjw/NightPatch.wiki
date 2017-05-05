@@ -1,6 +1,6 @@
 This tutorial is based on [Pike's blog](https://pikeralpha.wordpress.com/2017/01/30/4398/).
 
-This tutorial requires bsdiff. So before doing this, you have to install bsdiff. Install [brew](https://brew.sh) and `brew install bsdiff`.
+This tutorial requires bsdiff. So before doing this, you have to install bsdiff. Install [brew](https://brew.sh) and `$ brew install bsdiff`.
 
 First, clone NightPatch-master.
 
