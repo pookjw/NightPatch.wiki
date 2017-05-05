@@ -42,7 +42,7 @@ Create patch file on Desktop.
 
 You can find new patch file on Desktop named BUILD.patch. If your macOS build is 16F71b, file name is 16F71b.patch. Move it to `NightPatch-master/patch` folder.
 
-It’s time to record SHA1 value. NightPatch checks SHA1 value of CoreBrightness for preventing patch error. But this is optional because you can skip SHA1 verification process when you patch using `./NightPatch -skipCheckSHA` command.
+It’s time to record SHA1 value. NightPatch checks SHA1 value of CoreBrightness for preventing patch error.
 
 Try this command.
 
