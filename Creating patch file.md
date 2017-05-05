@@ -62,7 +62,7 @@ Record SHA1 of patched CoreBrightness.
 
 `$ shasum /System/Library/PrivateFrameworks/CoreBrightness.framework/Versions/A/CoreBrightness`
 
-Save SHA1 to `NightPatch-master/sha/sha-BUILD_patch.txt`.
+Save SHA1 as `NightPatch-master/sha/sha-BUILD_patch.txt`.
 
 Revert CoreBrightness.
 
