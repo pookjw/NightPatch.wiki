@@ -24,7 +24,7 @@ Change 9, d, 6, 5, 6, 8 to 1, 1, 1, 1, 1, 1 like this.
 
 0**1**00 0000 0**1**00 0000
 
-And save file. Copy edited file to System.
+And save file. Move edited file to System.
 
 `$ sudo mv ~/Desktop/CoreBrightness-patch /System/Library/PrivateFrameworks/CoreBrightness.framework/Versions/A/CoreBrightness`
 
@@ -62,7 +62,7 @@ Record SHA1 of patched CoreBrightness.
 
 `$ shasum /System/Library/PrivateFrameworks/CoreBrightness.framework/Versions/A/CoreBrightness`
 
-Save SHA1 as `NightPatch-master/sha/sha-BUILD_patch.txt`.
+Save SHA1 as `NightPatch-master/sha/sha-BUILD_patched.txt`.
 
 Revert CoreBrightness.
 
