@@ -26,7 +26,7 @@ Change 9, d, 6, 5, 6, 8 to 1, 1, 1, 1, 1, 1 like this.
 
 And save file. Move edited file to System.
 
-`$ sudo mv ~/Desktop/CoreBrightness-patch /System/Library/PrivateFrameworks/CoreBrightness.framework/Versions/A/CoreBrightness`
+`$ sudo mv ~/Desktop/CoreBrightness-patch /System/Library/PrivateFrameworks/CoreBrightness.framework/Versions/A`
 
 Codesign file.
 
