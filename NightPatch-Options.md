@@ -19,4 +19,3 @@ example)
 `$ ./NightPatch.sh -revert combo -skipCheckSHA`
 
 `$ ./NightPatch.sh -skipCheckSHA -customBuild -verbose`
-`
