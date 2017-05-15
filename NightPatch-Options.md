@@ -16,6 +16,6 @@ I introduce a few NightPatch options.
 
 example)
 
-`$ ./NightPatch.sh -revert combo -skipCheckSHA`
+`$ ./NightPatch.sh -revert combo -customBuild`
 
-`$ ./NightPatch.sh -skipCheckSHA -customBuild -verbose`
+`$ ./NightPatch.sh -skipCheckSHA -verbose`
