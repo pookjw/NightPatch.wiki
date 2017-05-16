@@ -6,7 +6,7 @@ I introduce a few NightPatch options.
 
 `-revert` : Revert using backup.
 
-`-revert combo` : Revert using macOS Combo uptate. (works without backup.)
+`-revert combo` : Revert using macOS Combo uptate. (works without backup)
 
 `-skipCheckSHA` : Skip checking SHA1 verification.
 
