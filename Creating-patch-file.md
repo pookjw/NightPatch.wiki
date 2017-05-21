@@ -4,6 +4,12 @@ Requires NightPatch Version 107 or later.
 
 This tutorial requires bsdiff. So before doing this, you have to install bsdiff. Install [brew](https://brew.sh) and `$ brew install bsdiff`.
 
+First, clone NightPatch-master.
+
+`$ git clone https://github.com/pookjw/NightPatch`
+
+`$ cd NightPatch`
+
 Try this command.
 
 `./NightPatch.sh -make`
