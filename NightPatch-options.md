@@ -1,4 +1,4 @@
-`./NightPatch.sh : Patch macOS.`
+`./NightPatch.sh` : Patch macOS.
 
 I introduce a few NightPatch options.
 
