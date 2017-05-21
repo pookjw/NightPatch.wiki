@@ -24,4 +24,4 @@ Change 9, d, 6, 5, 6, 8 to 1, 1, 1, 1, 1, 1 like this.
 
 Save modified file. Enter `done!`.
 
-Done. Patch files were created on `patch/16G8c.patch`, `sha/sha-16G8c_original.txt` and `sha/sha-16G8c_patched.txt`.
+Done. Patch files were created on `patch/[BUILD].patch`, `sha/sha-[BUILD]_original.txt` and `sha/sha-[BUILD]_patched.txt`.
