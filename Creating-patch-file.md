@@ -1,5 +1,7 @@
 This tutorial is based on [Pike's blog](https://pikeralpha.wordpress.com/2017/01/30/4398/).
 
+Requires NightPatch Version 107 or later.
+
 This tutorial requires bsdiff. So before doing this, you have to install bsdiff. Install [brew](https://brew.sh) and `$ brew install bsdiff`.
 
 Try this command.
@@ -23,5 +25,3 @@ Change 9, d, 6, 5, 6, 8 to 1, 1, 1, 1, 1, 1 like this.
 Save modified file. Enter `done!`.
 
 Done. Patch files were created on `patch/16G8c.patch`, `sha/sha-16G8c_original.txt` and `sha/sha-16G8c_patched.txt`.
-
-P.s. Requires NightPatch Version 107 or later.
