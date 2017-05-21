@@ -14,6 +14,8 @@ I introduce a few NightPatch options.
 
 `-verbose` : verbose mode.
 
+`-make` : Create patch file.
+
 example)
 
 `$ ./NightPatch.sh -revert combo -customBuild`
