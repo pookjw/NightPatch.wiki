@@ -8,13 +8,13 @@ I introduce a few NightPatch options.
 
 `-revert combo` : Revert using macOS Combo uptate. (works without backup)
 
+`-make` : Create patch file.
+
 `-skipCheckSHA` : Skip checking SHA1 verification.
 
 `-customBuild` : Set fake system build.
 
 `-verbose` : verbose mode.
-
-`-make` : Create patch file.
 
 example)
 
