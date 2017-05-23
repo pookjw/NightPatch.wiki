@@ -12,7 +12,7 @@ First, clone NightPatch-master.
 
 Try this command.
 
-`./NightPatch.sh -make`
+`$ ./NightPatch.sh -make`
 
 Then you can see CoreBrightness-patch on your Desktop. Open it with Hex Editor like [iHex (App Store)](https://itunes.apple.com/us/app/ihex-hex-editor/id909566003?mt=12) App.
 
@@ -32,4 +32,4 @@ Save modified file. Enter `done!`.
 
 Done. Patch files were created on `patch/[BUILD].patch`, `sha/sha-[BUILD]_original.txt` and `sha/sha-[BUILD]_patched.txt`.
 
-To patch, enter `./NightPatch.sh` command.
+To patch, enter `$ ./NightPatch.sh` command.
