@@ -6,9 +6,11 @@ I introduce a few NightPatch options.
 
 `-help` : Show this message.
 
-`-revert` : Revert using backup.
+`-patch` : Enable Night Shift on your macOS.
 
-`-revert combo` : Revert using macOS Combo uptate. (works without backup)
+`-revert` : Revert macOS using backup.
+
+`-revert combo` : Revert macOS using macOS Combo uptate. (works without backup)
 
 `-make` : Create patch file.
 
@@ -22,8 +24,8 @@ I introduce a few NightPatch options.
 
 example)
 
+`$ ./NightPatch.sh -patch -skipCheckSHA -verbose`
+
 `$ ./NightPatch.sh -revert combo`
 
 `$ ./NightPatch.sh -make -verbose`
-
-`$ ./NightPatch.sh -skipCheckSHA -verbose`
