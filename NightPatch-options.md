@@ -4,6 +4,8 @@ I introduce a few NightPatch options.
 
 `./NightPatch.sh [option]`
 
+`-help` : Show this message.
+
 `-revert` : Revert using backup.
 
 `-revert combo` : Revert using macOS Combo uptate. (works without backup)
@@ -18,6 +20,8 @@ I introduce a few NightPatch options.
 
 example)
 
-`$ ./NightPatch.sh -revert combo -customBuild`
+`$ ./NightPatch.sh -revert combo`
+
+`$ ./NightPatch.sh -make -verbose`
 
 `$ ./NightPatch.sh -skipCheckSHA -verbose`
