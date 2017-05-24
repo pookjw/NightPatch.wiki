@@ -1,7 +1,3 @@
-`./NightPatch.sh` : Patch macOS.
-
-I introduce a few NightPatch options.
-
 `./NightPatch.sh [option]`
 
 `-help` : Show this message.
