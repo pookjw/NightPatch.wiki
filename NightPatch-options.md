@@ -14,6 +14,8 @@ I introduce a few NightPatch options.
 
 `-skipCheckSHA` : Skip checking SHA1 verification.
 
+`-skipCheckSystem` : Skip checking system (macOS version, SIP).
+
 `-customBuild` : Set fake system build.
 
 `-verbose` : verbose mode.
