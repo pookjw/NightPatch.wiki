@@ -6,7 +6,7 @@
 
 `-revert` : Revert macOS using backup.
 
-`-revert combo` : Revert macOS using macOS Combo uptate. (works without backup)
+`-revert combo` : Revert macOS using macOS Combo uptate. (Works without backup. Not for macOS Beta.)
 
 `-make` : Create patch file.
 
